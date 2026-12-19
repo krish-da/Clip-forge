@@ -1,0 +1,6 @@
+{
+  "name": "ClipForge Studio",
+  "description": "Local-first AI video clipping, fast stream transcription, concurrent video processing queue, and pro short-form reel editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
